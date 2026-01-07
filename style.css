@@ -1,0 +1,32 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+#crypto-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  width: auto;
+  border: 2px solid #ccc;
+  border-radius: 1rem;
+  align-items: center;
+  padding: 1rem;
+}
+
+.card h2 {
+  text-align: center;
+}
+
+.image-wrapper {
+  height: 50px;
+  width: 50px;
+  margin: 0.5rem;
+}
